@@ -1,0 +1,32 @@
+{
+  "name": "bb-plugin-conversation-merge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "bb": "0.50.1",
+    "bbPluginSdk": "0.6.157"
+  },
+  "bb": {
+    "name": "Conversation Merge [Experimental]",
+    "description": "Builds an editable draft from a fork's own completed exchanges and sends the confirmed text back to the thread it was forked from.",
+    "branding": {
+      "icon": "GitMerge"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": []
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.157",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "hono": "^4.13.22",
+    "sonner": "^1.7.4",
+    "typescript": "^5.7.0"
+  }
+}
